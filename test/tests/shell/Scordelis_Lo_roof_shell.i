@@ -312,7 +312,7 @@
     type = ShellResultantsAux
     variable = force_1
     stress_resultant = axial_force_0
-    thickness = 0.01
+    thickness = 0.25
     through_thickness_order = SECOND
     execute_on = TIMESTEP_END
   []
@@ -320,7 +320,7 @@
     type = ShellResultantsAux
     variable = force_2
     stress_resultant = axial_force_1
-    thickness = 0.01
+    thickness = 0.25
     through_thickness_order = SECOND
     execute_on = TIMESTEP_END
   []
@@ -328,7 +328,7 @@
     type = ShellResultantsAux
     variable = moment_11
     stress_resultant = bending_moment_0
-    thickness = 0.01
+    thickness = 0.25
     through_thickness_order = SECOND
     execute_on = TIMESTEP_END
   []
@@ -336,7 +336,7 @@
     type = ShellResultantsAux
     variable = moment_22
     stress_resultant = bending_moment_1
-    thickness = 0.01
+    thickness = 0.25
     through_thickness_order = SECOND
     execute_on = TIMESTEP_END
   []
@@ -345,7 +345,7 @@
     type = ShellResultantsAux
     variable = moment_12
     stress_resultant = bending_moment_01
-    thickness = 0.01
+    thickness = 0.25
     through_thickness_order = SECOND
     execute_on = TIMESTEP_END
   []
@@ -353,7 +353,7 @@
     type = ShellResultantsAux
     variable = shear_12
     stress_resultant = shear_force_01
-    thickness = 0.01
+    thickness = 0.25
     through_thickness_order = SECOND
     execute_on = TIMESTEP_END
   []
@@ -361,7 +361,7 @@
     type = ShellResultantsAux
     variable = shear_13
     stress_resultant = shear_force_02
-    thickness = 0.01
+    thickness = 0.25
     through_thickness_order = SECOND
     execute_on = TIMESTEP_END
   []
@@ -369,7 +369,7 @@
     type = ShellResultantsAux
     variable = shear_23
     stress_resultant = shear_force_12
-    thickness = 0.01
+    thickness = 0.25
     through_thickness_order = SECOND
     execute_on = TIMESTEP_END
   []
